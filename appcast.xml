@@ -19,10 +19,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 </ul>
 <p>适用于 Apple 芯片、macOS 14 及以上。本地签名试用版，未经 Apple 公证，部分 Mac 可能阻止首次打开。</p>
 ]]></description>
-            <enclosure url="https://github.com/dengwenke/HotkeyRouter-Releases/releases/download/v26.2.12/HotkeyRouter-26.2.12-macOS-arm64.dmg" length="3646956" type="application/octet-stream" sparkle:edSignature="AHkUe8+O+bZLLIWdWK9OdKG3PxhKEcHPRzr97/dfwT68zC10y2ar+E/aGISsLipXjcWebQBdoJsDXt2S6L3xAg=="></enclosure>
+            <enclosure url="https://github.com/hereiswink/HotkeyRouter-Releases/releases/download/v26.2.12/HotkeyRouter-26.2.12-macOS-arm64.dmg" length="3646956" type="application/octet-stream" sparkle:edSignature="AHkUe8+O+bZLLIWdWK9OdKG3PxhKEcHPRzr97/dfwT68zC10y2ar+E/aGISsLipXjcWebQBdoJsDXt2S6L3xAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aAwOvT3KsR4m9I8Ja40J/gQv+Vvov38CZBU9peDNkdOIHDQTwE2TDiBA4epCImHMcUulRFvUPjPiq2DszcubAg==
-length: 1879
+edSignature: XkjZzATYTwjgtPbkFszEdz72tV5nYzKP9ewYHLGHHUoSr+qarvmeCKJX8NIbu6ZNHnaboYqU/a9iehVrHISyBg==
+length: 1880
 -->

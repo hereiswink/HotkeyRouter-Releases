@@ -6,7 +6,7 @@
 
 ## 安装
 
-1. 打开[发布列表](https://github.com/dengwenke/HotkeyRouter-Releases/releases)，下载最新试用版附件中的 DMG。可用同名的 SHA-256 文件核对下载。
+1. 打开[发布列表](https://github.com/hereiswink/HotkeyRouter-Releases/releases)，下载最新试用版附件中的 DMG。可用同名的 SHA-256 文件核对下载。
 2. 退出旧版，将「热键路由」拖入「应用程序」。升级时请在原位置替换，保留应用名称。
 3. 推出磁盘，再打开应用。点击菜单栏分叉图标，在「设置」中查看辅助功能和输入监控权限。
 
