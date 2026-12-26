@@ -5,18 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>热键路由</title>
         <sparkle:bundleIdentifier>local.hotkeyrouter.independent</sparkle:bundleIdentifier>
         <item>
-            <title>26.2.11</title>
-            <pubDate>Sat, 26 Dec 2026 10:19:22 +0800</pubDate>
-            <sparkle:version>128</sparkle:version>
-            <sparkle:shortVersionString>26.2.11</sparkle:shortVersionString>
+            <title>26.2.12</title>
+            <pubDate>Sat, 26 Dec 2026 22:12:52 +0800</pubDate>
+            <sparkle:version>129</sparkle:version>
+            <sparkle:shortVersionString>26.2.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>支持在应用内自动检查、下载和安装更新，无需登录 GitHub。</p><p>本地签名试用版，未经 Apple 公证，部分 Mac 可能阻止首次打开。</p>
+            <description><![CDATA[<h2>热键路由 26.2.12 · 构建 129</h2>
+<ul>
+<li>首页新增快捷键实验室。点「检测一次」，用鼠标切到目标应用，按下组合键后返回查看。按键仍会正常执行。</li>
+<li>修饰键迟迟未松开时取消本次选择。自动路由一分钟内连续中断三次，本次运行会退回只读。</li>
+<li>诊断报告按只读、自动路由和体检分别统计输入排队延迟。</li>
+</ul>
+<p>适用于 Apple 芯片、macOS 14 及以上。本地签名试用版，未经 Apple 公证，部分 Mac 可能阻止首次打开。</p>
 ]]></description>
-            <enclosure url="https://github.com/dengwenke/HotkeyRouter-Releases/releases/download/v26.2.11/HotkeyRouter-26.2.11-macOS-arm64.dmg" length="3628545" type="application/octet-stream" sparkle:edSignature="MRvXOLJMYVvatJX5cZwuC+nPmiXcnVTIcDnbrgwQCFBLLQHb4qq4V1HO5t+uIbCHe9s/eTq15gMbez2KZ8T6AQ=="></enclosure>
+            <enclosure url="https://github.com/dengwenke/HotkeyRouter-Releases/releases/download/v26.2.12/HotkeyRouter-26.2.12-macOS-arm64.dmg" length="3646956" type="application/octet-stream" sparkle:edSignature="AHkUe8+O+bZLLIWdWK9OdKG3PxhKEcHPRzr97/dfwT68zC10y2ar+E/aGISsLipXjcWebQBdoJsDXt2S6L3xAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sfPr+j9xJkhV8kda2kuT5l6Csa3hiOyXefWTXFeayN6jiAgmrKlRy6Cr2nyzk9LXE4s1p7Gex6MmpVGZVqltAw==
-length: 1486
+edSignature: aAwOvT3KsR4m9I8Ja40J/gQv+Vvov38CZBU9peDNkdOIHDQTwE2TDiBA4epCImHMcUulRFvUPjPiq2DszcubAg==
+length: 1879
 -->
