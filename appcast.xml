@@ -1,0 +1,22 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>热键路由</title>
+        <sparkle:bundleIdentifier>local.hotkeyrouter.independent</sparkle:bundleIdentifier>
+        <item>
+            <title>26.2.11</title>
+            <pubDate>Sat, 26 Dec 2026 10:19:22 +0800</pubDate>
+            <sparkle:version>128</sparkle:version>
+            <sparkle:shortVersionString>26.2.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>支持在应用内自动检查、下载和安装更新，无需登录 GitHub。</p><p>本地签名试用版，未经 Apple 公证，部分 Mac 可能阻止首次打开。</p>
+]]></description>
+            <enclosure url="https://github.com/dengwenke/HotkeyRouter-Releases/releases/download/v26.2.11/HotkeyRouter-26.2.11-macOS-arm64.dmg" length="3628545" type="application/octet-stream" sparkle:edSignature="MRvXOLJMYVvatJX5cZwuC+nPmiXcnVTIcDnbrgwQCFBLLQHb4qq4V1HO5t+uIbCHe9s/eTq15gMbez2KZ8T6AQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: sfPr+j9xJkhV8kda2kuT5l6Csa3hiOyXefWTXFeayN6jiAgmrKlRy6Cr2nyzk9LXE4s1p7Gex6MmpVGZVqltAw==
+length: 1486
+-->
