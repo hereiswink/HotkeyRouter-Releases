@@ -1,4 +1,6 @@
-# 热键路由 · macOS 试用版
+# 热键路由 · 旧版更新兼容入口
+
+**[下载最新公测版](https://github.com/hereiswink/hotkey-router/releases) · [项目源码](https://github.com/hereiswink/hotkey-router) · [反馈问题](https://github.com/hereiswink/hotkey-router/issues)**
 
 在菜单栏检查快捷键冲突，选择由哪个应用处理快捷键。适用于 Apple 芯片的 Mac，需要 macOS 14 或更高版本。
 
@@ -6,7 +8,7 @@
 
 ## 安装
 
-1. 打开[发布列表](https://github.com/hereiswink/HotkeyRouter-Releases/releases)，下载最新试用版附件中的 DMG。可用同名的 SHA-256 文件核对下载。
+1. 打开[发布列表](https://github.com/hereiswink/hotkey-router/releases)，下载最新试用版附件中的 DMG。可用同名的 SHA-256 文件核对下载。
 2. 退出旧版，将「热键路由」拖入「应用程序」。升级时请在原位置替换，保留应用名称。
 3. 推出磁盘，再打开应用。点击菜单栏分叉图标，在「设置」中查看辅助功能和输入监控权限。
 
@@ -16,4 +18,4 @@
 
 使用 26.2.2 至 26.2.10 的用户可以先下载一次新版 DMG，再用旧版「选择更新包…」完成迁移。更早版本请按上述步骤安装。
 
-此仓库仅用于分发安装包、校验文件和更新信息。应用源码未公开。Sparkle 及相关组件的许可声明随应用提供。
+此处保留 26.2.11、26.2.12 的原始附件及旧客户端需要的签名更新清单。新版本统一发布到 [hotkey-router](https://github.com/hereiswink/hotkey-router/releases)。
